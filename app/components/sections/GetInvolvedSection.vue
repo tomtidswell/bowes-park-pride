@@ -16,7 +16,7 @@
             and fun.
           </p>
           <a
-            href="https://docs.google.com/forms/d/e/1FAIpQLSdpt0DULJ5gwzbi6hcydO4_HZvtL4p_7U6YIwJpjgMyL5a_5g/viewform?usp=dialog"
+            href="https://forms.gle/7EQ7UvNdPG2EoKm86"
             target="_blank"
             rel="noopener noreferrer"
             class="card-btn"
