@@ -3,9 +3,9 @@
     <HeroBanner />
     <FundraisingSection />
     <EventsSection />
+    <GetInvolvedSection />
     <SponsorsPreview />
     <LocationMapSection />
-    <GetInvolvedSection />
     <InfoSection />
   </div>
 </template>
