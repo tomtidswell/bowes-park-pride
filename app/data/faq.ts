@@ -22,7 +22,7 @@ export const faqData: FaqEntry[] = [
   },
   {
     question: 'Is the event accessible?',
-    answer: 'Yes! The event takes place on a flat, paved street. We are committed to making the event as accessible as possible. If you have specific accessibility needs, please get in touch and we will do our best to accommodate you.',
+    answer: "We want everyone to enjoy the party 💖 but we want to be honest: Myddleton Road is a small street and gets very busy, so space on the pavements and road can be tight. We're aiming to have a quieter spot in the Myddleton Road Community Garden, and we've applied for funding for ramps and an accessible toilet, though we can't guarantee them yet. Any access needs? Contact us ✨",
   },
   {
     question: 'How much does it cost?',
