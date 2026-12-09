@@ -47,7 +47,7 @@ export const eventsData: EventItem[] = [
     description:
       "Gather your most faithful friends for a Traitors Quiz raising money for Bowes Park Pride 2027. Devious questions, fabulous prizes and plenty of camp chaos. £12pp, max group of 6.",
     location: "The Hillbilly Social",
-    link: "https://bowes-park-pride.sumupstore.com/product/traitors-quiz",
+    link: "https://bowes-park-pride.sumupstore.com/product/traitors-quiz-21st-january-2027",
     linkLabel: "Get tickets",
     tag: "Fundraiser",
   },
