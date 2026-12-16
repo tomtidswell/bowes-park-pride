@@ -11,6 +11,22 @@ export interface EventItem {
 
 export const eventsData: EventItem[] = [
   {
+    title: "St Patrick's Gay Quiz",
+    date: "17 March 2027",
+    isoDate: "2027-03-17",
+    description:
+      "Celebrate St Patrick's Gay with us at our St Patrick's themed quiz ☘️ More details coming soon.",
+    location: "The Hillbilly Social",
+  },
+  {
+    title: "Taskmaster Quiz",
+    date: "11 March 2027",
+    isoDate: "2027-03-11",
+    description:
+      "Get ready for our Taskmaster themed quiz 🏆 More details coming soon.",
+    location: "The Hillbilly Social",
+  },
+  {
     title: "Football vs Homophobia",
     date: "20 February 2027",
     isoDate: "2027-02-20",
