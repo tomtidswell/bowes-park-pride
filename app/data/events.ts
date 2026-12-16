@@ -44,7 +44,7 @@ export const eventsData: EventItem[] = [
     description:
       "Pick a side for our Boybands vs Girlbands fundraising quiz, raising money for Bowes Park Pride 2027. £12pp.",
     location: "The Hillbilly Social",
-    link: "https://bowes-park-pride.sumupstore.com/product/boyband-vs-girlbands-quiz",
+    link: "https://bowes-park-pride.sumupstore.com/product/boyband-vs-girlbands-quiz-11th-feb-2027",
     linkLabel: "Get tickets",
     tag: "Fundraiser",
   },
