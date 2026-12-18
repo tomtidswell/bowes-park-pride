@@ -27,6 +27,15 @@ export const eventsData: EventItem[] = [
     location: "The Hillbilly Social",
   },
   {
+    title: "LGBTQ+ History in Haringey",
+    date: "3 March 2027",
+    isoDate: "2027-03-03",
+    description:
+      "Join us at 7pm for a talk exploring the rich LGBTQ+ history of Haringey, led by local publisher and Bowes Park Pride committee member Daniel Jenkins, with guest Annabel Gee from Bruce Castle Museum 🏳️‍🌈 More details coming soon.",
+    location: "Shaftesbury Hall, N11",
+    tag: "Talk",
+  },
+  {
     title: "Football vs Homophobia",
     date: "20 February 2027",
     isoDate: "2027-02-20",
