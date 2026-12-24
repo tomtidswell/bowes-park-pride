@@ -27,12 +27,14 @@ export const eventsData: EventItem[] = [
     location: "The Hillbilly Social",
   },
   {
-    title: "LGBTQ+ History in Haringey",
+    title: "Queer at Heart: LGBTQ+ Life in Haringey",
     date: "3 March 2027",
     isoDate: "2027-03-03",
     description:
-      "Join us at 7pm for a talk exploring the rich LGBTQ+ history of Haringey, led by local publisher and Bowes Park Pride committee member Daniel Jenkins, with guest Annabel Gee from Bruce Castle Museum 🏳️‍🌈 More details coming soon.",
+      "Join Daniel Jenkins (Bowes Park Pride) and Annabel Gee (Bruce Castle Museum) at 7pm for a queer journey through Haringey's history 🏳️‍🌈 From pioneering entertainers to the fight against Section 28.",
     location: "Shaftesbury Hall, N11",
+    link: "https://www.eventbrite.co.uk/e/queer-at-heart-a-short-history-of-lgbtq-life-in-the-heart-of-haringey-tickets-2007762845719?aff=oddtdtcreator",
+    linkLabel: "Book free (donations welcome)",
     tag: "Talk",
   },
   {
