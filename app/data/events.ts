@@ -66,6 +66,8 @@ export const eventsData: EventItem[] = [
     description:
       "Thinking about volunteering for Bowes Park Pride 2027? Come along for an informal evening to find out more about the roles available and how you can get involved.",
     location: "The Hillbilly Social",
+    link: "https://forms.gle/NXqT88nzXJSHQ36SA",
+    linkLabel: "Sign up to volunteer",
   },
   {
     title: "Traitors Quiz",
